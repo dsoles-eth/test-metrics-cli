@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "test-metrics-cli"
+version = "0.1.0"
+description = "A lightweight CLI tool that analyzes local test suite performance, execution times, and flakiness to optimize developer feedback loops."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "pytest", "networkx", "requests"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/test-metrics-cli"
